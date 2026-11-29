@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shivraj Ambilwade · Mechanical Design & Robotics Portfolio</title>
+<meta name="description" content="Portfolio of Shivraj Rajendra Ambilwade – M.Sc. Mechatronics student in Nordhausen. Mechanical design, 3D printing, prototyping and robotics.">
+<style>
+:root{--ink:#14161a;--muted:#5b6270;--line:#e3e5ea;--bg:#fafaf8;--card:#fff;--accent:#d9480f;--accent-soft:#fff1e8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;background:rgba(250,250,248,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav b{font-weight:700;letter-spacing:-.01em}
+nav ul{display:flex;gap:22px;list-style:none;font-size:15px}
+nav ul a{text-decoration:none;color:var(--muted)} nav ul a:hover{color:var(--ink)}
+header{padding:88px 0 64px;border-bottom:1px solid var(--line)}
+.eyebrow{font-family:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.05;letter-spacing:-.03em;margin:14px 0 20px;max-width:16ch}
+.lead{font-size:20px;color:var(--muted);max-width:60ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.btn{display:inline-block;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--ink)}
+.btn.primary{background:var(--ink);color:#fff}
+.btn:hover{transform:translateY(-1px)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:48px}
+.facts div{background:var(--card);padding:18px 20px}
+.facts strong{display:block;font-size:26px;letter-spacing:-.02em}
+.facts span{color:var(--muted);font-size:14px}
+section{padding:80px 0;border-bottom:1px solid var(--line)}
+h2{font-size:34px;letter-spacing:-.02em;margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:40px;max-width:65ch}
+.project{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;margin-bottom:72px;align-items:start}
+.project:last-child{margin-bottom:0}
+.project.flip .media{order:2}
+.media{display:grid;gap:10px}
+.media.two{grid-template-columns:1fr 1fr}
+.media img,.media video{width:100%;border-radius:10px;border:1px solid var(--line);background:#fff;display:block;object-fit:cover}
+.media .tall{aspect-ratio:3/4}
+.media .wide{aspect-ratio:16/10}
+.tag{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;color:var(--muted);letter-spacing:.05em;text-transform:uppercase}
+.project h3{font-size:26px;letter-spacing:-.015em;margin:6px 0 12px;line-height:1.2}
+.project p{color:#333a45;margin-bottom:14px}
+.project ul{padding-left:18px;color:#333a45;margin-bottom:16px}
+.project li{margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chips span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:#8a2e05;border:1px solid #ffd8c2}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+.card h4{font-size:18px;margin-bottom:4px}
+.card .meta{font-size:14px;color:var(--muted);margin-bottom:12px}
+.card p,.card li{font-size:15.5px;color:#333a45}
+.card ul{padding-left:18px}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
+.skills h4{font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:10px}
+.skills p{font-size:16px}
+.timeline{border-left:2px solid var(--line);padding-left:24px;display:grid;gap:28px}
+.timeline div{position:relative}
+.timeline div::before{content:"";position:absolute;left:-31px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.timeline .when{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;color:var(--muted)}
+footer{padding:64px 0;text-align:left}
+footer h2{margin-bottom:12px}
+footer p{color:var(--muted);margin-bottom:24px}
+@media (max-width:820px){.project,.project.flip{grid-template-columns:1fr}.project.flip .media{order:0}nav ul{display:none}header{padding:56px 0 48px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Shivraj Ambilwade</b>
+<ul><li><a href="#projects">Projects</a></li><li><a href="#industry">Industry</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header><div class="wrap">
+<div class="eyebrow">Mechanical design · Robotics · 3D printing</div>
+<h1>I design it in CAD, print it, build it, test it, then improve it.</h1>
+<p class="lead">M.Sc. Mechatronics student at Nordhausen University of Applied Sciences. I have 6 years of CAD experience and almost two years of R&amp;D experience in industry. I am looking for a Werkstudent position, an internship or a Master thesis in robotics, mechanical design or additive manufacturing.</p>
+<div class="cta">
+<a class="btn primary" href="assets/cv/Shivraj_Ambilwade_CV.pdf">Download CV</a>
+<a class="btn" href="mailto:shivrajambilwade21@gmail.com">Email me</a>
+<a class="btn" href="https://www.linkedin.com/in/shivrajambilwade/">LinkedIn</a>
+</div>
+<div class="facts">
+<div><strong>6 yrs</strong><span>CAD (SolidWorks, Fusion 360, CATIA, Creo)</span></div>
+<div><strong>AIR 9</strong><span>ABU Robocon India, team captain 2023</span></div>
+<div><strong>~2 yrs</strong><span>R&amp;D and robot design in industry</span></div>
+<div><strong>20 h/wk</strong><span>Available during the semester, more in breaks</span></div>
+</div>
+</div></header>
+
+<section id="projects"><div class="wrap">
+<h2>Selected projects</h2>
+<p class="sub">Hardware I designed and built myself. Each one went through several rounds of CAD, printing and testing.</p>
+
+<article class="project">
+<div class="media">
+<img class="wide" src="assets/img/harmonic-render.jpg" alt="CAD render of a 3D-printable harmonic (strain-wave) drive">
+<div class="media two">
+<img class="tall" src="assets/img/gearbox-print-1.jpg" alt="3D-printed gearbox prototype held in hand">
+<img class="tall" src="assets/img/gearbox-print-2.jpg" alt="3D-printed ring gear and planet stage">
+</div>
+<img class="wide" src="assets/img/harmonic-section.jpg" alt="Section view of the harmonic drive showing bearings and flexspline">
+<video class="wide" src="assets/video/actuator-test.mp4" poster="assets/img/actuator-test.jpg" controls muted loop playsinline></video>
+</div>
+<div>
+<div class="tag">2026 – present · Personal workshop</div>
+<h3>3D-printed actuators for robot joints: cycloidal, harmonic and planetary</h3>
+<p>Compact, high-ratio gearboxes are the most expensive part of a robot joint. I design my own and FDM-print them, so I can try out ideas quickly and cheaply.</p>
+<ul>
+<li>Designed three types of reducer in CAD: a <b>strain-wave (harmonic) drive</b> with an elliptical wave generator, a <b>cycloidal drive</b>, and a <b>planetary stage</b>.</li>
+<li>Laid out bearings, flexspline and housing with section views to check fits and tolerances before printing.</li>
+<li>Printed, assembled and tested each prototype with an <b>STM32</b>, then changed the design based on the results.</li>
+<li>Built a bench test setup for the printed actuator (video), with the motor wired to the controller for running and checking the gearbox.</li>
+</ul>
+<img src="assets/img/cycloidal-calc.jpg" alt="Cycloidal gearbox parameter calculation" style="width:100%;border-radius:8px;border:1px solid var(--line);margin:4px 0 12px">
+<div class="chips"><span>CAD (SolidWorks / Fusion 360)</span><span>FDM printing</span><span>Tolerancing</span><span>STM32</span><span>Iterative testing</span></div>
+</div>
+</article>
+
+<article class="project flip">
+<div class="media">
+<video class="wide" src="assets/video/swerve-module.mp4" poster="assets/img/swerve-module.jpg" controls muted loop playsinline></video>
+<div class="media two">
+<video class="tall" src="assets/video/swerve-v2-steer.mp4" poster="assets/img/swerve-v2-steer.jpg" controls muted loop playsinline></video>
+<video class="tall" src="assets/video/swerve-v2-detail.mp4" poster="assets/img/swerve-v2-detail.jpg" controls muted loop playsinline></video>
+</div>
+</div>
+<div>
+<div class="tag">Nov 2026 · Unmanned ground vehicle</div>
+<h3>Differential swerve drive module</h3>
+<p>A fully 3D-printed drive module for an omnidirectional ground vehicle. Two motors drive the large ring gears. When they turn at the same speed the wheel spins, and when their speeds differ the wheel steers. The output stage uses herringbone gears.</p>
+<ul>
+<li>Designed the ring gears, carrier and herringbone output stage for printing on an FDM printer.</li>
+<li>Assembled and wired the module, then ran it on the bench to check the drive and steering motions.</li>
+<li>Second version (bottom videos): a stacked gear train between two plates, a printed wheel fork with a red tyre, and a stepper motor driving the steering. Shown turning on the bench.</li>
+<li>Builds on my Bachelor thesis on swerve drives (see below).</li>
+</ul>
+<div class="chips"><span>Mechanism design</span><span>Herringbone gears</span><span>3D printing</span><span>Motor control</span></div>
+</div>
+</article>
+
+<article class="project">
+<div class="media"><img src="assets/img/walker.jpg" alt="3D-printed walking-linkage robot prototype" style="aspect-ratio:1/1"></div>
+<div>
+<div class="tag">Personal project</div>
+<h3>Linkage walking robot (Strandbeest-style)</h3>
+<p>A walking platform in which each leg is a printed multi-bar linkage that turns rotation into a stepping motion. No leg needs its own actuator.</p>
+<ul>
+<li>Modelled the linkage legs and frame in CAD and printed every structural part.</li>
+<li>Tuned the link lengths and joint clearances to get a smooth gait without binding.</li>
+</ul>
+<div class="chips"><span>Linkage kinematics</span><span>CAD assemblies</span><span>3D printing</span></div>
+</div>
+</article>
+
+<article class="project flip">
+<div class="media">
+<video class="wide" src="assets/video/spider-walk.mp4" poster="assets/img/spider-walk.jpg" controls muted loop playsinline></video>
+<img class="wide" src="assets/img/quadruped-1.jpg" alt="Two servo-driven quadruped robots">
+<div class="media two">
+<img class="wide" src="assets/img/quadruped-legs.jpg" alt="Printed legs with micro servos">
+<img class="wide" src="assets/img/quadruped-assembly.jpg" alt="Quadruped robot body assembly">
+</div>
+</div>
+<div>
+<div class="tag">Mar 2026 – present · Student Research Centre (MINT SFZ) Nordhausen</div>
+<h3>Quadruped "spider" robot, built with students</h3>
+<p>As a student mentor I lead hands-on robotics projects, in German, for young students: 3D printing, Calliope mini, and an ESP32 spider robot with servo legs and an ultrasonic sensor.</p>
+<ul>
+<li>Built and programmed my own version (video): a 3D-printed body with servo legs, walking on the desk.</li>
+<li>Prepared the printed parts and assembly steps, and guided students through wiring and programming.</li>
+<li>Explained mechanical and electronic concepts in simple terms.</li>
+</ul>
+<div class="chips"><span>ESP32</span><span>Servos</span><span>Teaching</span><span>German-speaking team</span></div>
+</div>
+</article>
+
+<article class="project">
+<div class="media"><div class="card" style="height:100%;display:flex;flex-direction:column;justify-content:center"><div class="tag">Bachelor thesis</div><h4 style="font-size:22px;margin:8px 0">Omnidirectional movement with independent wheel steering</h4><p>Full Model-Based Definition (MBD) documentation for manufacturing with laser cutting and 3D printing.</p></div></div>
+<div>
+<div class="tag">Nov 2022 – Mar 2023 · Savitribai Phule Pune University</div>
+<h3>Swerve drive system</h3>
+<ul>
+<li>Designed and analysed a swerve drive in which every wheel is steered on its own, for agile robots.</li>
+<li>Made the parts cheaper and faster to produce using laser cutting and 3D printing.</li>
+<li>Produced full MBD documentation, so the parts could be made from the 3D model without separate drawings.</li>
+</ul>
+<div class="chips"><span>SolidWorks</span><span>MBD</span><span>Laser cutting</span><span>DFM</span></div>
+</div>
+</article>
+</div></section>
+
+<section id="industry"><div class="wrap">
+<h2>Industry R&amp;D work</h2>
+<p class="sub">Knest Manufacturers, Pune · Jul 2024 – Sep 2025. Products for high-rise construction, taken from concept to field validation. Images are not shown because the work is confidential.</p>
+<div class="grid">
+<div class="card"><h4>Hydraulic Claw</h4><div class="meta">CAD → prototype → field test → patent documentation</div><p>A mechanical claw on a hydraulic cylinder that lifts safety screens. I took it from the first CAD model through the prototype build and testing on site to the patent documents.</p></div>
+<div class="card"><h4>Perimeter Safety Screen (PSS)</h4><div class="meta">Automated edge protection</div><p>An automated edge protection system for high-rise construction, designed for manufacturing and for use on site.</p></div>
+<div class="card"><h4>Core Retracting System (CRS)</h4><div class="meta">Multi-platform retraction</div><p>Retraction on several platforms with corner stripping panels, which made on-site operation more efficient.</p></div>
+<div class="card"><h4>Solar-powered dirt screen</h4><div class="meta">Sensors + motorized cleaning</div><p>A concept with an RS485 wind sensor and a motorized cleaning system that cuts down manual maintenance.</p></div>
+<div class="card"><h4>Drop Head system</h4><div class="meta">Formwork support</div><p>Designed and tested a drop head for formwork support and faster de-shuttering.</p></div>
+<div class="card"><h4>Recognition</h4><div class="meta">Knest Manufacturers</div><p>Best Team Award (Aug 2024) and Excellence Award (Nov 2024).</p></div>
+</div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills</h2>
+<p class="sub">Tools I use regularly.</p>
+<div class="skills">
+<div><h4>CAD &amp; design</h4><p>SolidWorks, Fusion 360, AutoCAD, CATIA, Creo · assemblies, technical drawings, GD&amp;T, MBD, enclosure design</p></div>
+<div><h4>Prototyping &amp; manufacturing</h4><p>FDM 3D printing, laser cutting, CAM, design for manufacturing, BOMs, supplier coordination, functional testing</p></div>
+<div><h4>Robotics &amp; electronics</h4><p>ROS 2, Gazebo, STM32, ESP32, optical encoders, RS485 sensors, actuator integration, control systems</p></div>
+<div><h4>Software</h4><p>Python, C++, MATLAB, MS Office / Excel</p></div>
+<div><h4>Languages</h4><p>English B2 · German A2 (learning B1) · Hindi native</p></div>
+</div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<h2>Experience &amp; education</h2>
+<p class="sub">&nbsp;</p>
+<div class="timeline">
+<div><div class="when">Oct 2025 – present</div><b>M.Sc. Mechatronics</b>, Nordhausen University of Applied Sciences: automation technology, mechatronic systems design, machine dynamics</div>
+<div><div class="when">Mar 2026 – present</div><b>Student Mentor, Robotics</b>, Student Research Centre Nordhausen</div>
+<div><div class="when">Jul 2024 – Sep 2025</div><b>Research &amp; Development Engineer</b>, Knest Manufacturers, Pune</div>
+<div><div class="when">Nov 2023 – May 2024</div><b>Robotics Design Engineer</b>, The Innovation Story, Mumbai: designed, built and tested robot prototypes in iterative cycles</div>
+<div><div class="when">2019 – 2023</div><b>B.E. Mechanical Engineering</b>, Savitribai Phule Pune University · Design internships at Auto Engina and Vardhishnu Technologies</div>
+<div><div class="when">2021 – 2024</div><b>Robotics competitions</b>: ABU Robocon All India Rank 9, Best Aesthetics Award 2022, team captain 2023 · FIRST Tech Challenge 2024 Innovate Award</div>
+</div>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+<h2>Let's build something.</h2>
+<p>I'm based in Nordhausen (Thuringia) and open to Werkstudent jobs, internships and a Master thesis in robotics, mechanical design or additive manufacturing.</p>
+<div class="cta" style="margin-top:0">
+<a class="btn primary" href="mailto:shivrajambilwade21@gmail.com">shivrajambilwade21@gmail.com</a>
+<a class="btn" href="tel:+491747173435">+49 174 7173435</a>
+<a class="btn" href="assets/cv/Shivraj_Ambilwade_CV.pdf">CV (PDF)</a>
+</div>
+</div></footer>
+</body>
+</html>
